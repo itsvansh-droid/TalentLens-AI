@@ -47,6 +47,7 @@ def read_resumes(uploaded_files) -> tuple[list[str], list[str], list[str]]:
 def main() -> None:
     """Take inputs from the sidebar and show the dashboard."""
     st.set_page_config(page_title="TalentLens AI", page_icon=":mag:", layout="wide")
+    show_stars()
 
     st.title(":mag: TalentLens AI")
     st.caption("Smart Resume Screening and Candidate Ranking System")
@@ -96,3 +97,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

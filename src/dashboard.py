@@ -8,7 +8,7 @@ from src.vectorizer import top_keywords
 
 SCORE = "Match Score (%)"
 SKILL_SCORE = "Skill Match (%)"
-BLUE, GREY = "#4F8BF9", "#E8ECF4"
+BLUE, GREY = "#818CF8", "#2A335C"
 
 STYLE = """
 <style>
@@ -140,3 +140,4 @@ def show_keywords_tab(table: pd.DataFrame) -> None:
     for row, name in enumerate(table.index):
         with st.expander(name):
             st.dataframe(top_keywords(table, row), hide_index=True)
+
