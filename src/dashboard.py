@@ -49,7 +49,7 @@ def donut_chart(value: float) -> alt.LayerChart:
         .mark_text(fontSize=26, fontWeight="bold", color=BLUE)
         .encode(text="Text:N")
     )
-    return (ring + label).properties(height=200)
+    return (ring + label).properties(height=200, background="transparent")
 
 
 def show_summary(ranking: pd.DataFrame) -> None:

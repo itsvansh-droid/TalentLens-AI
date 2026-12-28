@@ -1,4 +1,4 @@
-﻿"""TalentLens AI - main Streamlit app."""
+"""TalentLens AI - main Streamlit app."""
 
 import streamlit as st
 
@@ -14,6 +14,7 @@ from src.pdf_reader import PDFReadError, extract_text_from_pdf
 from src.privacy import remove_personal_info
 from src.ranker import rank_candidates
 from src.skills import find_skills
+from src.stars import show_stars
 from src.text_cleaner import clean_text
 from src.vectorizer import create_tfidf_table
 
