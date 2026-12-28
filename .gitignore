@@ -1,0 +1,15 @@
+# Virtual environment and cache
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Never upload resumes or results
+data/resumes/*
+!data/resumes/.gitkeep
+*.pdf
+*.csv
