@@ -1,4 +1,7 @@
-# TalentLens AI
+﻿# TalentLens AI
+
+## [Live Demo: Open the App](https://talentlens-ai-vansh.streamlit.app/)
+
 
 Smart Resume Screening and Candidate Ranking System built with Python, Scikit-learn and Streamlit.
 
@@ -46,3 +49,4 @@ python -m pytest -v
 - Matching is based on words, not meaning
 - Experience is an estimate
 - This is a screening aid. A person must make the final hiring decision
+
