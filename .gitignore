@@ -13,3 +13,5 @@ data/resumes/*
 !data/resumes/.gitkeep
 *.pdf
 *.csv
+
+.venv/
