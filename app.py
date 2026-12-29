@@ -14,8 +14,8 @@ from src.pdf_reader import PDFReadError, extract_text_from_pdf
 from src.privacy import remove_personal_info
 from src.ranker import rank_candidates
 from src.skills import find_skills
-from src.stars import show_stars
 from src.text_cleaner import clean_text
+from src.theme import show_theme
 from src.vectorizer import create_tfidf_table
 
 
@@ -47,10 +47,8 @@ def read_resumes(uploaded_files) -> tuple[list[str], list[str], list[str]]:
 def main() -> None:
     """Take inputs from the sidebar and show the dashboard."""
     st.set_page_config(page_title="TalentLens AI", page_icon=":mag:", layout="wide")
-    show_stars()
+    show_theme()
 
-    st.title(":mag: TalentLens AI")
-    st.caption("Smart Resume Screening and Candidate Ranking System")
 
     with st.sidebar:
         st.header("Inputs")
@@ -97,4 +95,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
 
