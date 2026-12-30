@@ -13,6 +13,7 @@ from src.matcher import calculate_scores
 from src.pdf_reader import PDFReadError, extract_text_from_pdf
 from src.privacy import remove_personal_info
 from src.ranker import rank_candidates
+from src.samples import SAMPLE_JOB, sample_files
 from src.skills import find_skills
 from src.text_cleaner import clean_text
 from src.theme import show_theme
@@ -60,6 +61,11 @@ def main() -> None:
             "Upload resumes (PDF only)", type=["pdf"], accept_multiple_files=True
         )
 
+    if st.sidebar.toggle("Use sample resumes"):
+        uploaded_files = sample_files()
+        job_description = job_description or SAMPLE_JOB
+        st.info(f"Demo mode with made-up resumes. Job description: {job_description}")
+
     cleaned_job = clean_text(job_description)
     if not cleaned_job or not uploaded_files:
         st.info("Add a job description and resumes in the sidebar to begin.")
@@ -95,6 +101,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
 
 
